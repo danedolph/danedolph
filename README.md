@@ -1,25 +1,19 @@
 # Hi, I'm Dane 👋
 
-I build **[Mokxi](https://mokxi.com)**. It's an electronics workbench that runs in your browser. Drop a board and some parts next to the code editor and hit Run. The circuit and the code run together in real time. Nothing to install.
+*"Your imagination is far more wonderful than any computer could ever be."*
 
-I'm building it solo. My other projects are on 🐝 **[danedolph.com](https://danedolph.com)**.
+</div>
 
-## What I built
+### 🛠️ Developing
 
-- **CPU emulators in Rust compiled to WebAssembly.** Real Arduino and ESP32 firmware runs right in the tab.
-- **A circuit simulator.** It handles diodes, transistors and op-amps and gets checked against ngspice.
-- **A C++ compiler in the browser.** Sketches compile on your own machine. MicroPython and CircuitPython run too.
-- **Everything around it.** Accounts, live collab, classrooms, billing and support all on Cloudflare.
+**[Mokxi.com](https://mokxi.com)** - An electronics workbench that runs in your browser. There is 14,200+ makers
+building on Mokxi.
 
-## How I work
+### ⚡ Stack
 
-I run the whole thing. Product, code, design, support and deploys. I lead a team of AI coding agents so my job is picking what to build and making sure it's good before it ships. We put out a few releases a week.
+[![Stack](https://skillicons.dev/icons?i=rust,wasm,ts,cloudflare,vite)](https://skillicons.dev)
 
-## Stack
+### 📫 Find me
 
-`Rust` · `WebAssembly` · `TypeScript` · `Vite` · `Cloudflare Workers` · `D1` · `Durable Objects` · `R2` · `Stripe` · `Playwright` · `Vitest`
-
-## Get in touch
-
-- 🐝 [danedolph.com](https://danedolph.com)
-- 🌐 [mokxi.com](https://mokxi.com)
+[![danedolph.com](https://img.shields.io/badge/danedolph.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=89CFF0)](https://danedolph.com)
+[![mokxi.com](https://img.shields.io/badge/mokxi.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=89CFF0)](https://mokxi.com)
