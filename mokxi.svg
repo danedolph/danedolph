@@ -1,7 +1,7 @@
-<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mokxi.com">
+<svg width="150" height="48" viewBox="0 0 150 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mokxi.com">
   <title>mokxi.com</title>
-  <rect width="256" height="256" rx="60" fill="#242938"/>
-  <g transform="translate(48 48) scale(2.5)">
+  <rect width="150" height="48" rx="11" fill="#242938"/>
+  <g transform="translate(10 8) scale(0.5)">
     <g fill="#57a8ff">
       <path d="M10 13 L23.2 13 L54 51 L40.8 51 Z"/>
       <path d="M40.8 13 L54 13 L23.2 51 L10 51 Z"/>
@@ -9,4 +9,5 @@
     <circle cx="32" cy="32" r="8.6" fill="#242938"/>
     <circle cx="32" cy="32" r="5.4" fill="#dfe4ec"/>
   </g>
+  <text x="50" y="30.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">mokxi.com</text>
 </svg>
