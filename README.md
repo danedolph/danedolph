@@ -11,7 +11,7 @@ building on Mokxi.
 
 ### ⚡ Stack
 
-[![Stack](https://skillicons.dev/icons?i=rust,wasm,cpp,c,ts,js,py,nodejs,cloudflare,sqlite,vite,vitest,arduino,raspberrypi,githubactions,linux&perline=8)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=rust,cpp,c,ts,js,py,nodejs,cloudflare,linux&perline=9)](https://skillicons.dev)
 
 ### 📫 Find me
 
