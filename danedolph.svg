@@ -1,0 +1,11 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="danedolph.com">
+  <title>danedolph.com</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g stroke="#89CFF0" stroke-width="12" stroke-linecap="round" fill="none">
+    <circle cx="128" cy="128" r="72"/>
+    <ellipse cx="128" cy="128" rx="32" ry="72"/>
+    <path d="M56 128 H200"/>
+    <path d="M68 92 H188"/>
+    <path d="M68 164 H188"/>
+  </g>
+</svg>
