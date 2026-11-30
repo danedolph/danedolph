@@ -17,6 +17,4 @@ building on Mokxi.
 
 [![mokxi.com](./mokxi.svg)](https://mokxi.com)
 [![danedolph.com](./danedolph.svg)](https://danedolph.com)
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/YOUR-HANDLE)
-
 
