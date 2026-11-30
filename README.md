@@ -6,7 +6,7 @@
 
 ### 🛠️ Developing
 
-**[Mokxi.com](https://mokxi.com)** - An electronics workbench that runs in your browser. There is 14,200+ makers
+**[Mokxi.com](https://mokxi.com)** - An electronics workbench that runs in your browser. There is 15,200+ makers
 building on Mokxi.
 
 ### ⚡ Stack
